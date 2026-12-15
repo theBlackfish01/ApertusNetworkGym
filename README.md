@@ -1,5 +1,9 @@
 # Apertus Lightpath: plain-language routing policies for optical networks
 
+> This repository contains the Hack Apertus 2026 version of Apertus Lightpath.
+> I’m continuing this work as **Readback**, exploring when an optical network
+> should ask its operator to clarify a routing instruction.
+
 Hack Apertus Track 2B. An operator of an optical transport network types an instruction in plain
 language ("the Zurich–Milan span is under maintenance", "at most four hops, then the shortest in
 km"), in English, German, French or Italian. Apertus v1.5 8B translates it once into one line of
